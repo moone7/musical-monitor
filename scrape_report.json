@@ -4,101 +4,101 @@
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T03:59:36.442025"
+    "ts": "2026-12-06T03:37:44.005336"
   },
   "df962388_北京": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T03:59:45.251019"
+    "ts": "2026-12-06T03:37:54.693697"
   },
   "df962388_深圳": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T03:59:54.311613"
+    "ts": "2026-12-06T03:38:03.582908"
   },
   "df962388_杭州": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:03.751285"
+    "ts": "2026-12-06T03:38:13.748580"
   },
   "df962388_成都": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:12.486014"
+    "ts": "2026-12-06T03:38:24.486417"
   },
   "df962388_南京": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:21.018110"
+    "ts": "2026-12-06T03:38:34.141777"
   },
   "df962388_天津": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:30.120803"
+    "ts": "2026-12-06T03:38:42.558305"
   },
   "df962388_西安": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:39.352379"
+    "ts": "2026-12-06T03:38:52.575584"
   },
   "df962388_苏州": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:48.143539"
+    "ts": "2026-12-06T03:39:03.758280"
   },
   "df962388_长沙": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:00:56.972306"
+    "ts": "2026-12-06T03:39:15.087616"
   },
   "df962388_全国(含广/武/渝)": {
-    "reached": true,
+    "reached": false,
     "count": 0,
-    "error": "",
+    "error": "fetch 返回空（不可达/超时/证书）",
     "sample": [],
-    "ts": "2026-12-05T04:01:00.868653"
+    "ts": "2026-12-06T03:39:26.889976"
   },
   "saoju": {
     "reached": true,
     "count": 0,
     "error": "",
     "sample": [],
-    "ts": "2026-12-05T04:01:03.945242"
+    "ts": "2026-12-06T03:39:29.964057"
   },
   "damai": {
     "reached": false,
     "count": 0,
     "error": "fetch 返回空（动态页/不可达）",
     "sample": [],
-    "ts": "2026-12-05T04:02:42.597363"
+    "ts": "2026-12-06T03:39:35.388624"
   },
   "_summary": {
-    "ran_at": "2026-12-05 11:59",
+    "ran_at": "2026-12-06 11:37",
     "enable_scrape": true,
     "has_net": true,
     "total_shows": 10,
     "total_performances": 172,
     "auto_discovered_new": 0,
     "new_titles": [],
-    "sources_healthy": 2,
+    "sources_healthy": 1,
     "sources_total": 12
   }
 }
